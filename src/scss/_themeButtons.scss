@@ -1,0 +1,33 @@
+.theme-buttons {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.theme-btn {
+  position: relative;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+  background: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.theme-btn img {
+  width: 33em;
+  height: auto;
+}
+
+.theme-btn span {
+  position: absolute;
+  bottom: 2em;
+  color: white;
+  font-weight: bold;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.7);
+  pointer-events: none;
+  font-size: 2rem;
+}

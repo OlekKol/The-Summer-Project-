@@ -1,0 +1,17 @@
+@import 'variables';
+html, body {
+  margin: 0;
+  padding: 0;
+  height: auto;
+  overflow-y: auto; 
+  font-family: sans-serif;
+}
+
+
+.mainPage {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 20px;
+  color: $color2;
+}

@@ -1,0 +1,160 @@
+.soft-abilitys-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 2rem;
+  width: 100%;
+  z-index: 10;
+}
+
+
+.soft-abilitys-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 85vw;
+}
+
+.SoftAbilitys-text {
+  color: white;
+  text-shadow: 
+    0 0 4px rgba(0,0,0,0.7),  
+    0 0 6px rgba(255,255,255,0.2); 
+  font-size: 2rem;
+  line-height: 1.5;
+}
+
+.switchlanguage-btn {
+  all: unset;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  color: white;
+  text-decoration: none;
+  transition: transform 0.2s ease, filter 0.3s ease;
+  position: relative;
+  z-index: 20;
+
+  img {
+    width: 12.4em;
+    max-width: 100%;
+    height: 5vh;
+    object-fit: contain;
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.6))
+            drop-shadow(0 0 10px rgba(0, 0, 0, 0.5));
+    transition: filter 0.3s ease;
+    pointer-events: none;
+  }
+
+  span {
+    color: $color2;
+    text-shadow: 
+        0 0 3px rgba(0, 0, 0, 0.8), 
+        0 0 6px rgba(255, 255, 255, 0.3); 
+    font-size: 1.5rem;
+  }
+
+  &:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+  }
+}
+
+
+.language-dropdown {
+  position: fixed;
+  top: 20%;
+  right: 1rem;
+  background: rgba(20, 20, 20, 0.95);
+  border-radius: 12px;
+  list-style: none;
+  padding: 0.5rem 0;
+  min-width: 180px;
+  max-height: 60vh;
+  overflow-y: auto;
+
+
+  scrollbar-width: none;
+  -ms-overflow-style: none; 
+}
+
+.language-dropdown::-webkit-scrollbar {
+  display: none; 
+}
+
+
+.language-option {
+  padding: 0.5rem 1rem;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s ease, transform 0.15s ease;
+  text-align: left;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateX(3px);
+  }
+
+  &:active {
+    transform: scale(0.98) translateX(2px);
+    filter: brightness(1.2);
+  }
+}
+
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .language-dropdown {
+    top: 15%;
+    right: 0.5rem;
+    min-width: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .language-dropdown {
+    top: auto;
+    bottom: 2rem;
+    right: 50%;
+    transform: translateX(50%); 
+    min-width: 200px;
+  }
+
+  .switchlanguage-btn span {
+    font-size: 1rem;
+  }
+
+  .SoftAbilitys-text {
+    font-size: 1rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .language-dropdown {
+    min-width: 160px;
+  }
+
+  .SoftAbilitys-text {
+    font-size: 0.95rem;
+  }
+
+  .switchlanguage-btn span {
+    font-size: 0.9rem;
+  }
+}
